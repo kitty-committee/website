@@ -38,7 +38,7 @@ async function getHonourary(id: string): Promise<FcMember | null> {
 
 	return {
 		...result,
-		FcRank: "Honourary",
+		FcRank: "Meonourary",
 		FcRankIcon: "/honourary.png",
 		ID: parseInt(id),
 	};
